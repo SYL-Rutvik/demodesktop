@@ -113,6 +113,7 @@
             this.printlbl.TabIndex = 6;
             this.printlbl.Text = "label4";
             this.printlbl.Visible = false;
+            this.printlbl.Click += new System.EventHandler(this.printlbl_Click);
             // 
             // Form1
             // 

@@ -43,5 +43,10 @@ namespace demodesktop
         {
 
         }
+
+        private void printlbl_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
